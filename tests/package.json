@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-website-tests",
+  "private": true,
+  "description": "Regression checks for the static portfolio site (not part of the deployed site).",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.11.0",
+    "playwright": "1.63.0"
+  }
+}

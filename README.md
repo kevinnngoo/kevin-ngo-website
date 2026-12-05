@@ -5,7 +5,7 @@ theme with green accents and adapts to mobile and desktop screens.
 
 ## Features
 
-- Sticky navigation, hero, about, professional experience, selected projects, technical skills, education, and contact sections
+- Onyx and Forest Green layout with sticky navigation, a professional intro, the MEDITECH workflow, selected projects, skills, education, and contact
 - Curated project descriptions that identify learning and in-progress work
 - Responsive layout and keyboard-accessible mobile navigation
 - Contact form that prepares an email in the visitor's email client
@@ -18,18 +18,24 @@ third-party JavaScript dependencies.
 ## Project structure
 
 - `index.html` — page content and metadata
-- `css/style.css` — layout, colors, and responsive styles
-- `js/script.js` — mobile navigation, project cards, and contact form behavior
-- `images/` — portfolio images and project artwork
+- `style.css` and `script.js` — homepage styling, navigation, and contact form behavior
+- `assets/` — homepage portrait, favicon, and self-hosted fonts
+- `tests/` — Playwright browser checks and GitHub activity tests
 
-The project cards are intentionally maintained in `js/script.js` so their
-selection and descriptions stay deliberate rather than being chosen by live
-repository activity.
+Project descriptions and their order are maintained in `index.html`.
+
+## Browser tests
+
+From `tests/`, run `npm ci`, then `npx playwright install chromium firefox webkit`.
+Run `npm test` for Chromium or set `BROWSERS=chromium,firefox,webkit` in your
+environment before running it to exercise all three engines. Set
+`PORTFOLIO_URL` to an accessible preview URL to run the same checks against it.
 
 ## Deploy
 
-The portfolio can be published as a static site by hosting the repository's
-files and serving `index.html` from the site root.
+The Vercel project `kevin-website` serves `kevinqngo.com` from
+`kevinnngoo/kevin-ngo-website` on `main`. Review changes on a branch using a
+Vercel Preview deployment before merging.
 
 ## License
 
