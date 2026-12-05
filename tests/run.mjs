@@ -56,7 +56,7 @@ async function menuChecks(browser, b, w) {
 
   ok("button named Menu, collapsed", (await p.getByRole("button", { name: "Menu", expanded: false }).count()) === 1);
 
-  // WebKit on macOS follows Safari's default of skipping links on Tab; Alt+Tab includes them.
+  // WebKit on macOS follows Safari's keyboard-navigation preferences.
   const tabKey = browser === "webkit" && process.platform === "darwin" ? "Alt+Tab" : "Tab";
   const order = [];
   for (let i = 0; i < 6; i++) {
@@ -102,7 +102,8 @@ async function menuChecks(browser, b, w) {
     await p.keyboard.press(tabKey);
     focused.push(await p.evaluate(() => {
       const a = document.activeElement, c = getComputedStyle(a);
-      return a.textContent.trim() + (c.outlineStyle !== "none" && parseFloat(c.outlineWidth) >= 2 ? "" : "(no ring)");
+      const label = a.closest(".site-nav__links") ? a.textContent.trim() : a.tagName;
+      return label + (c.outlineStyle !== "none" && parseFloat(c.outlineWidth) >= 2 ? "" : "(no ring)");
     }));
   }
   ok("open: focus order and rings", focused.join(",") === "Experience,Projects,Education,Skills,Contact", focused.join(" > "));
