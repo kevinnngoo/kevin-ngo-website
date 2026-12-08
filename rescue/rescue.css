@@ -1,0 +1,258 @@
+/* App review landing page. Uses the tokens and base styles from /style.css. */
+
+.rescue-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  border-bottom: var(--border);
+  backdrop-filter: blur(8px);
+}
+
+.rescue-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--nav-height);
+}
+
+.rescue-header__name {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.rescue-hero {
+  padding-block: var(--space-9) var(--space-8);
+}
+
+.rescue-hero > * { max-width: 56rem; }
+
+.rescue-hero h1 {
+  margin-top: var(--space-4);
+  font-size: clamp(2rem, 1.4rem + 3vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+}
+
+.rescue-lede {
+  margin-top: var(--space-5);
+  font-size: var(--text-md);
+  color: var(--color-text-secondary);
+  max-width: 44rem;
+}
+
+.rescue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.rescue-section {
+  padding-block: var(--space-8) 0;
+  scroll-margin-top: calc(var(--nav-height) + var(--space-4));
+}
+
+.rescue-section h2 {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  padding-top: var(--space-6);
+  border-top: var(--border);
+}
+
+.rescue-section > p,
+.rescue-section > ul,
+.rescue-section > ol {
+  max-width: 44rem;
+  margin-top: var(--space-4);
+}
+
+.rescue-intro {
+  color: var(--color-text-secondary);
+}
+
+.rescue-cards,
+.rescue-plans {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+  padding: 0;
+  list-style: none;
+}
+
+.rescue-cards { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.rescue-plans { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+
+.rescue-card,
+.rescue-plan {
+  padding: var(--space-5);
+  border: var(--border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.rescue-card h3,
+.rescue-plan h3 {
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.rescue-card p,
+.rescue-plan p,
+.rescue-plan ul {
+  margin-top: var(--space-3);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}
+
+.rescue-plan ul { padding-left: 1.1rem; }
+.rescue-plan li + li { margin-top: var(--space-2); }
+
+.rescue-plan--featured {
+  border-color: var(--color-accent-quiet);
+  background: var(--color-surface-accent);
+}
+
+.rescue-price {
+  font-size: var(--text-lg) !important;
+  font-weight: 650;
+  color: var(--color-text) !important;
+}
+
+.rescue-price span {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 400;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.rescue-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.rescue-stats div {
+  padding: var(--space-4);
+  border: var(--border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--space-2);
+}
+
+.rescue-stats dt { font-size: var(--text-sm); color: var(--color-text-secondary); }
+.rescue-stats dd { font-size: var(--text-xl); font-weight: 650; }
+
+.rescue-steps,
+.rescue-limits { padding-left: 1.25rem; }
+.rescue-steps { list-style: decimal; }
+.rescue-limits, .rescue-plan ul { list-style: disc; }
+.rescue-steps li::marker, .rescue-limits li::marker, .rescue-plan li::marker { color: var(--color-text-muted); }
+.rescue-steps li + li,
+.rescue-limits li + li { margin-top: var(--space-3); }
+
+.rescue-faq {
+  margin-top: var(--space-5);
+  max-width: 44rem;
+}
+
+.rescue-faq details {
+  border-bottom: var(--border);
+  padding-block: var(--space-4);
+}
+
+.rescue-faq summary {
+  cursor: pointer;
+  font-weight: 500;
+  min-height: 1.5rem;
+}
+
+.rescue-faq details p {
+  margin-top: var(--space-3);
+  color: var(--color-text-secondary);
+}
+
+.rescue-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: var(--space-4) var(--space-5);
+  margin-top: var(--space-6);
+  max-width: 48rem;
+}
+
+.rescue-field { display: flex; flex-direction: column; gap: var(--space-2); }
+.rescue-field--wide { grid-column: 1 / -1; }
+
+.rescue-field label,
+.rescue-field legend {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.rescue-field fieldset { border: 0; padding: 0; margin: 0; }
+.rescue-field legend { margin-bottom: var(--space-2); }
+
+.rescue-field input:not([type="radio"]),
+.rescue-field select,
+.rescue-field textarea {
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.rescue-field textarea { resize: vertical; }
+
+.rescue-field input:focus-visible,
+.rescue-field select:focus-visible,
+.rescue-field textarea:focus-visible,
+.rescue-faq summary:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.rescue-field [aria-invalid="true"] { border-color: #e0a39a; }
+
+.rescue-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  margin-right: var(--space-5);
+  font-weight: 400 !important;
+}
+
+.rescue-radio input { width: 1.1rem; height: 1.1rem; accent-color: var(--color-accent); }
+
+.rescue-form .button { justify-self: start; width: fit-content; }
+
+.rescue-status { min-height: 1.5rem; font-size: var(--text-sm); color: var(--color-text-secondary); }
+
+.rescue-contact { color: var(--color-text-secondary); }
+
+.rescue-footer {
+  margin-top: var(--space-9);
+  padding-block: var(--space-6);
+  border-top: var(--border);
+}
+
+@media (max-width: 30rem) {
+  .rescue-header__cta { padding-inline: var(--space-4); }
+  .rescue-hero { padding-block: var(--space-7) var(--space-6); }
+}
+
+/* Links inside running text are underlined so they don't rely on colour alone. */
+.rescue p a:not(.button):not(.arrow-link),
+.rescue li a:not(.button) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

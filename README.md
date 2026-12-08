@@ -31,6 +31,13 @@ Run `npm test` for Chromium or set `BROWSERS=chromium,firefox,webkit` in your
 environment before running it to exercise all three engines. Set
 `PORTFOLIO_URL` to an accessible preview URL to run the same checks against it.
 
+## App review page (`/rescue/`)
+
+`rescue/` holds a standalone landing page for app reviews. It reuses the tokens in
+`style.css`, has no third-party scripts, and its intake form opens a pre-filled email
+(nothing is stored). It carries `noindex` and isn't linked from the homepage until launch.
+Run `npm run test:rescue` from `tests/` for its accessibility, layout and form checks.
+
 ## Deploy
 
 The Vercel project `kevin-website` serves `kevinqngo.com` from
