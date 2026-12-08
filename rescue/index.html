@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-built app review and fixes · Kevin Ngo</title>
+  <meta name="description" content="Fixed-price reviews and fixes for apps built with Lovable, Bolt, Replit, v0 or Cursor. A software engineer checks your app by hand before real users and payments hit it.">
+  <!-- Keep out of search until launch day. Remove this line when the page goes live. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="author" content="Kevin Ngo">
+  <meta name="theme-color" content="#101312">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your AI-built app, checked by a software engineer">
+  <meta property="og:description" content="Fixed prices. Verified findings with proof. Lovable, Bolt, Replit, v0 and Cursor apps on Supabase.">
+  <meta property="og:url" content="https://kevinqngo.com/rescue/">
+  <link rel="canonical" href="https://kevinqngo.com/rescue/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/rescue/rescue.css">
+  <script src="/rescue/rescue.js" defer></script>
+</head>
+
+<body class="rescue">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="rescue-header">
+    <div class="container rescue-header__inner">
+      <a class="rescue-header__name" href="/">Kevin Ngo</a>
+      <a class="button button--primary rescue-header__cta" href="#start">Book a free check</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Value proposition -->
+    <section class="container rescue-hero" aria-labelledby="hero-title">
+      <p class="meta">App review &amp; fixes for AI-built apps</p>
+      <h1 id="hero-title">Your AI-built app, checked by a software engineer before real users and payments hit it.</h1>
+      <p class="rescue-lede">Fixed prices. Verified findings with proof. For Lovable, Bolt, Replit, v0 and Cursor apps running on Supabase, often with Stripe.</p>
+      <div class="rescue-actions">
+        <a class="button button--primary" href="#start">Book a free 15-minute check</a>
+        <a class="button" href="#sample">See a sample review</a>
+      </div>
+    </section>
+
+    <!-- 2. The problem -->
+    <section class="container rescue-section" aria-labelledby="problems-title">
+      <h2 id="problems-title">What usually goes wrong</h2>
+      <p class="rescue-intro">The app works in the preview. Then real people sign up, and the same few problems show up again and again.</p>
+      <ul class="rescue-cards" role="list">
+        <li class="rescue-card">
+          <h3>Users can see each other's data</h3>
+          <p>Supabase row-level security is off or too loose, so anyone with your public key can read tables. In February 2026 one AI-built app <a href="https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities">exposed 18,697 user records</a> this way.</p>
+        </li>
+        <li class="rescue-card">
+          <h3>Login breaks after deploy</h3>
+          <p>Environment variables don't carry over, and redirect URLs still point at the preview. The AI keeps "fixing" it and burning credits.</p>
+        </li>
+        <li class="rescue-card">
+          <h3>Payments don't unlock anything</h3>
+          <p>The Stripe webhook points at a preview URL, isn't verified, or can be skipped, so people pay and get nothing, or get Pro for free.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 3. Packages and pricing -->
+    <section class="container rescue-section" id="pricing" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Packages and prices</h2>
+      <p class="rescue-intro">Introductory prices for the first clients, in exchange for honest feedback.</p>
+      <div class="rescue-plans">
+        <article class="rescue-plan">
+          <h3>Launch check call</h3>
+          <p class="rescue-price">Free <span>15 minutes</span></p>
+          <p>A quick look at your stack and launch plans. You get a straight answer on whether a review is worth it, plus a 10-point self-check list.</p>
+        </article>
+        <article class="rescue-plan rescue-plan--featured">
+          <h3>Launch Readiness Review</h3>
+          <p class="rescue-price">$249 <span>first 5 clients, then $349</span></p>
+          <ul>
+            <li>Read-only review of code, database rules and deploy settings</li>
+            <li>Up to 10 verified findings, each with evidence, severity, business impact and a fix plan</li>
+            <li>A fixed quote to fix them, and an honest fix-or-rebuild call</li>
+            <li>Delivered in 3 business days</li>
+            <li>Credited in full toward a Fix Sprint within 30 days</li>
+          </ul>
+        </article>
+        <article class="rescue-plan">
+          <h3>Fix Sprint</h3>
+          <p class="rescue-price">$900 <span>first 3 clients, then $1,200</span></p>
+          <ul>
+            <li>Fixes for the agreed findings, most serious first, as pull requests</li>
+            <li>Before-and-after proof for each fix</li>
+            <li>Handoff notes so your AI builder doesn't undo the fixes</li>
+            <li>10 calendar days, 14-day warranty on the fixes</li>
+          </ul>
+        </article>
+        <article class="rescue-plan">
+          <h3>Care Plan</h3>
+          <p class="rescue-price">$300 <span>per month, cancel anytime</span></p>
+          <ul>
+            <li>Monthly dependency and database security check</li>
+            <li>Uptime alert setup and a short monthly note</li>
+            <li>Up to 2 hours of fixes or small changes</li>
+            <li>Replies within 1 business day</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Sample review -->
+    <section class="container rescue-section" id="sample" aria-labelledby="sample-title">
+      <h2 id="sample-title">Sample review: BitByBit</h2>
+      <p class="rescue-intro">BitByBit is my own learning app (Next.js, Supabase, Stripe), built with AI help and already carefully hardened. I ran the same review on it that clients get.</p>
+      <dl class="rescue-stats">
+        <div><dt>Automated warnings from the database checker</dt><dd>8</dd></div>
+        <div><dt>Of those, intentional design after review</dt><dd>4</dd></div>
+        <div><dt>Issues found by hand review</dt><dd>5</dd></div>
+        <div><dt>Of those, not flagged by the checker</dt><dd>4</dd></div>
+      </dl>
+      <!-- LAUNCH CHECK: update this paragraph once F-01 (duplicate subscriptions) is reproduced or ruled out in Stripe test mode. -->
+      <p>The most important candidate was a payment edge case: two quick checkouts might create two subscriptions, bill a user twice, and later mark them as a free user. No scanner flagged it. Two of the five issues are still being reproduced in test mode, and this section will say which held up. That gap is why every finding in a client review is reproduced by hand before you see it.</p>
+      <p><a class="arrow-link" href="https://github.com/kevinnngoo/BitByBit">See the BitByBit code on GitHub</a></p>
+    </section>
+
+    <!-- 5. How it works -->
+    <section class="container rescue-section" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <ol class="rescue-steps">
+        <li><strong>Tell me about your app</strong> with the short form below.</li>
+        <li><strong>15-minute call</strong> to confirm it's a fit.</li>
+        <li><strong>Fixed price in writing</strong>, with a simple agreement and an NDA if you want one.</li>
+        <li><strong>Pay and share read-only access.</strong> No passwords, no production keys by email.</li>
+        <li><strong>Report in 3 business days.</strong> Fix it yourself, or have me fix it.</li>
+      </ol>
+    </section>
+
+    <!-- 6. Scope limits -->
+    <section class="container rescue-section" aria-labelledby="limits-title">
+      <h2 id="limits-title">What I don't do</h2>
+      <ul class="rescue-limits">
+        <li>No security certifications or guarantees. A review lowers risk; it can't prove an app has no flaws.</li>
+        <li>No penetration testing, load testing, or testing of your live production site.</li>
+        <li>No apps that handle health or medical data, and no apps that move money, lend, or trade.</li>
+        <li>No compliance work (HIPAA, SOC 2, PCI).</li>
+        <li>No native mobile apps, full rebuilds, or apps with more than about 25 database tables.</li>
+        <li>No same-day emergencies. I work evenings and weekends, Eastern time.</li>
+      </ul>
+    </section>
+
+    <!-- 7. About -->
+    <section class="container rescue-section" aria-labelledby="about-title">
+      <h2 id="about-title">Who you'd work with</h2>
+      <p>I'm Kevin Ngo, a full-time software engineer near Boston with a degree in Computer and Information Sciences. I build with the same AI tools you do, so I know where they cut corners. You work with me directly, not with an agency.</p>
+      <p class="rescue-links"><a href="https://github.com/kevinnngoo">GitHub</a> · <a href="/">Portfolio</a></p>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="container rescue-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <div class="rescue-faq">
+        <details>
+          <summary>Do you need my passwords or keys?</summary>
+          <p>No. I ask for read-only GitHub access and either a read-only database role or the output of Supabase's built-in security checker. If a secret is ever truly needed, it goes through a one-time secret link, never email or chat.</p>
+        </details>
+        <details>
+          <summary>Will the fixes break my Lovable or Bolt project?</summary>
+          <p>Fixes go into your GitHub repo as pull requests, so your builder's GitHub sync picks them up. The handoff notes list what not to ask the AI to change back.</p>
+        </details>
+        <details>
+          <summary>What if you don't find anything?</summary>
+          <p>If a review finds fewer than 3 verified, actionable issues, you get a full refund.</p>
+        </details>
+        <details>
+          <summary>Do you use AI?</summary>
+          <p>Yes, along with open-source scanners, to find candidate issues quickly. Nothing reaches your report until I've reproduced it by hand. Your code is never used to train AI models, and I never copy your users' data.</p>
+        </details>
+        <details>
+          <summary>What happens to my code afterward?</summary>
+          <p>My access is removed and local copies are deleted within 7 days of delivery, and I confirm it in writing. I never name a client publicly without written permission.</p>
+        </details>
+        <details>
+          <summary>Can you do it this weekend?</summary>
+          <p>Often, yes. Reviews start the next business day after access, and I take one Fix Sprint at a time, so ask about the current wait.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 9. Intake form and final call to action -->
+    <section class="container rescue-section" id="start" aria-labelledby="start-title">
+      <h2 id="start-title">Book a free 15-minute check</h2>
+      <p class="rescue-intro">Tell me about your app. This opens an email to me in your own email app, so nothing is stored on this site. I reply within 1 business day.</p>
+      <form class="rescue-form" id="intakeForm" novalidate>
+        <div class="rescue-field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="rescue-field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="rescue-field">
+          <label for="f-url">App link (optional)</label>
+          <input id="f-url" name="url" type="url" inputmode="url" placeholder="https://">
+        </div>
+        <div class="rescue-field">
+          <label for="f-platform">Built with</label>
+          <select id="f-platform" name="platform" required>
+            <option value="">Choose one</option>
+            <option>Lovable</option>
+            <option>Bolt</option>
+            <option>Replit</option>
+            <option>v0</option>
+            <option>Cursor or Claude Code</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="rescue-field">
+          <label for="f-users">Real users today</label>
+          <select id="f-users" name="users" required>
+            <option value="">Choose one</option>
+            <option>None yet</option>
+            <option>1 to 20</option>
+            <option>21 to 500</option>
+            <option>More than 500</option>
+          </select>
+        </div>
+        <div class="rescue-field">
+          <label for="f-payments">Takes payments?</label>
+          <select id="f-payments" name="payments" required>
+            <option value="">Choose one</option>
+            <option>Yes, Stripe</option>
+            <option>Yes, something else</option>
+            <option>Planned</option>
+            <option>No</option>
+          </select>
+        </div>
+        <div class="rescue-field rescue-field--wide">
+          <fieldset>
+            <legend>Does the app store health or medical information, or move money?</legend>
+            <label class="rescue-radio"><input type="radio" name="sensitive" value="No" required> No</label>
+            <label class="rescue-radio"><input type="radio" name="sensitive" value="Yes"> Yes</label>
+          </fieldset>
+        </div>
+        <div class="rescue-field rescue-field--wide">
+          <label for="f-problem">What's wrong, or what worries you?</label>
+          <textarea id="f-problem" name="problem" rows="5" required></textarea>
+        </div>
+        <div class="rescue-field rescue-field--wide">
+          <label for="f-launch">Launch date or deadline (optional)</label>
+          <input id="f-launch" name="launch" type="text" placeholder="For example: launching January 15">
+        </div>
+        <div class="rescue-field rescue-field--wide">
+          <button class="button button--primary" type="submit">Write the email</button>
+          <p class="rescue-status" id="intakeStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+      <p class="rescue-contact">Prefer plain email? <a href="mailto:kevinngo2002@gmail.com?subject=App%20review">kevinngo2002@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="container rescue-footer">
+    <p class="meta">© <span id="year">2026</span> Kevin Ngo · Independent work, not affiliated with any employer.</p>
+  </footer>
+</body>
+</html>

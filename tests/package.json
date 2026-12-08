@@ -3,7 +3,8 @@
   "private": true,
   "description": "Regression checks for the static portfolio site (not part of the deployed site).",
   "scripts": {
-    "test": "node run.mjs"
+    "test": "node run.mjs",
+    "test:rescue": "node rescue.mjs"
   },
   "devDependencies": {
     "axe-core": "4.11.0",
